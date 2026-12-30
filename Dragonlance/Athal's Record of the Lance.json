@@ -994,7 +994,1504 @@
 			]
 		}
 	],
-	"race": [],
+	"race": [
+		{
+			"name": "Metallic Draconian",
+			"source": "ARotL",
+			"edition": "one",
+			"creatureTypes": [
+				"dragon"
+			],
+			"size": [
+				"M"
+			],
+			"speed": 30,
+			"darkvision": 60,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Darkvision",
+					"entries": [
+						"You have {@sense Darkvision|XPHB} with a range of 60 feet."
+					]
+				}
+			],
+			"hasFluff": true,
+			"hasFluffImages": true,
+			"fluff": {
+				"entries": [
+					"Metallic draconians bear scales of gold, brass, bronze, copper, or silver. In the Dragon Armies, officers assign duties according to a hatchling’s scales. An aurak might learn to imitate an enemy commander’s voice while a baaz practices holding a shield wall.",
+					"A draconian who leaves the ranks often takes a few habits along. When a whistle sounds in a crowded market, four pairs of wings might fold at once. The wingless stranger who turned to count them might be an old friend.",
+					{
+						"type": "table",
+						"colLabels": [
+							"Variant",
+							"Scales",
+							"Specialty"
+						],
+						"colStyles": [
+							"col-4",
+							"col-2",
+							"col-6"
+						],
+						"rows": [
+							[
+								"{@race Metallic Draconian (Aurak)|ARotL|Aurak}",
+								"Gold",
+								"Blind foes with noxious fumes and slip past sentries in disguise."
+							],
+							[
+								"{@race Metallic Draconian (Baaz)|ARotL|Baaz}",
+								"Brass",
+								"Harden your scales to absorb a blow and stop an attacker in place."
+							],
+							[
+								"{@race Metallic Draconian (Bozak)|ARotL|Bozak}",
+								"Bronze",
+								"Use magic to cover a retreat in fog or strike with rays of fire."
+							],
+							[
+								"{@race Metallic Draconian (Kapak)|ARotL|Kapak}",
+								"Copper",
+								"Use your saliva to heal a companion or coat a weapon with venom."
+							],
+							[
+								"{@race Metallic Draconian (Sivak)|ARotL|Sivak}",
+								"Silver",
+								"Fly over defenses or borrow the face and voice of a fallen Humanoid."
+							]
+						],
+						"caption": "Metallic Draconians"
+					}
+				],
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://i.imgur.com/7HPfq9h.png"
+						}
+					}
+				]
+			}
+		},
+		{
+			"name": "Noble Draconian",
+			"source": "ARotL",
+			"edition": "one",
+			"creatureTypes": [
+				"dragon"
+			],
+			"size": [
+				"M"
+			],
+			"speed": 30,
+			"darkvision": 60,
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Darkvision",
+					"entries": [
+						"You have {@sense Darkvision|XPHB} with a range of 60 feet."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Glide",
+					"entries": [
+						"When you fall at least 10 feet and aren’t wearing Heavy armor, you can take a {@variantrule Reaction|XPHB} to spread your wings. You take no damage from the fall and can glide horizontally up to a distance equal to your {@variantrule Speed|XPHB}."
+					]
+				}
+			],
+			"hasFluff": true,
+			"hasFluffImages": true,
+			"fluff": {
+				"entries": [
+					"Noble draconians bear scales of red, white, blue, green, or black. The Dragon Armies hunted many of the first noble draconians. Villagers who had faced those armies often mistook the fugitives for the very soldiers pursuing them.",
+					"Some survivors remember a whole journey by the small kindnesses that made it possible. A ferryman charged the usual fare. A farmer left the hayloft unlatched. A child pointed out which road the soldiers had taken.",
+					{
+						"type": "table",
+						"colLabels": [
+							"Variant",
+							"Scales",
+							"Specialty"
+						],
+						"colStyles": [
+							"col-4",
+							"col-2",
+							"col-6"
+						],
+						"rows": [
+							[
+								"{@race Noble Draconian (Flame)|ARotL|Flame}",
+								"Red",
+								"Grow Large, take flight, and breathe a wider cone of fire."
+							],
+							[
+								"{@race Noble Draconian (Frost)|ARotL|Frost}",
+								"White",
+								"Scatter ice shards that injure and slow nearby enemies."
+							],
+							[
+								"{@race Noble Draconian (Lightning)|ARotL|Lightning}",
+								"Blue",
+								"Send lightning arcing between foes or sweep an enemy off its feet."
+							],
+							[
+								"{@race Noble Draconian (Vapor)|ARotL|Vapor}",
+								"Green",
+								"Draw magic from the Air, Animal, Earth, or Plant domain."
+							],
+							[
+								"{@race Noble Draconian (Venom)|ARotL|Venom}",
+								"Black",
+								"Strike from ambush and use your venomous bite to escape retaliation."
+							]
+						],
+						"caption": "Noble Draconians"
+					}
+				],
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://i.imgur.com/bXomSbQ.png"
+						}
+					}
+				]
+			}
+		}
+	],
+	"subrace": [
+		{
+			"name": "Aurak",
+			"source": "ARotL",
+			"raceName": "Metallic Draconian",
+			"raceSource": "ARotL",
+			"alias": [
+				"Aurak Draconian"
+			],
+			"skillProficiencies": [
+				{
+					"choose": {
+						"from": [
+							"arcana",
+							"deception",
+							"intimidation"
+						],
+						"count": 1
+					}
+				}
+			],
+			"additionalSpells": [
+				{
+					"ability": {
+						"choose": [
+							"int",
+							"wis",
+							"cha"
+						]
+					},
+					"known": {
+						"1": [
+							"eldritch blast|xphb#c"
+						]
+					},
+					"innate": {
+						"3": {
+							"daily": {
+								"1": [
+									"disguise self|xphb"
+								]
+							}
+						},
+						"5": {
+							"daily": {
+								"1": [
+									"misty step|xphb"
+								]
+							}
+						}
+					}
+				}
+			],
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Aurak Cunning",
+					"entries": [
+						"You have proficiency in one of the following skills of your choice: {@skill Arcana|XPHB}, {@skill Deception|XPHB}, or {@skill Intimidation|XPHB}."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Aurak Magic",
+					"entries": [
+						"You know the {@spell Eldritch Blast|XPHB} cantrip. Starting at character level 3, you always have the {@spell Disguise Self|XPHB} spell prepared. Starting at character level 5, you also have the {@spell Misty Step|XPHB} spell prepared at all times.",
+						"You can cast each of the two prepared spells once without a spell slot, and you regain the ability to cast that spell in this way when you finish a {@variantrule Long Rest|XPHB}. You can also cast either spell using any spell slots you have of the appropriate level.",
+						"Intelligence, Wisdom, or Charisma is your spellcasting ability for the spells you cast with this trait (choose when you select this species)."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Noxious Breath",
+					"entries": [
+						"When you take the {@action Attack|XPHB} action on your turn, you can replace one of your attacks with an exhalation of stinging fumes in a 10-foot {@variantrule Cone [Area of Effect]|XPHB|Cone}. Each creature in that area must succeed on a Constitution saving throw (DC 8 plus your Constitution modifier and {@variantrule Proficiency|XPHB|Proficiency Bonus}) or have the {@condition Blinded|XPHB} condition until the start of your next turn.",
+						"Once you use this trait, you can’t use it again until you finish a {@variantrule Short Rest|XPHB} or {@variantrule Long Rest|XPHB}."
+					]
+				}
+			],
+			"hasFluff": true,
+			"hasFluffImages": true,
+			"fluff": {
+				"entries": [
+					"Auraks are the rarest of the draconians who serve in the Dragon Armies. A typical aurak stands nearly 7 feet tall and weighs between 140 and 190 pounds. Short spines sweep back from the skull, and a row of sharp teeth shows when an aurak speaks. Their eyes can be red, green, or black. The gold scales, short tail, and absence of wings make an undisguised aurak easy to recognize.",
+					"The Dragon Highlords employ auraks as spies and enforcers. An aurak can slip past a sentry wearing the face of a trusted officer, deliver an order in the officer’s voice, and vanish through a barred gate before the deception comes to light. Experienced sentries learn to trust their noses. Even a convincing disguise can leave a whiff of sulfur in the guardroom.",
+					{
+						"type": "entries",
+						"name": "Behind the Disguise",
+						"entries": [
+							"An aurak might spend months rehearsing the small habits of a single person. Which gesture have you kept long after the assignment ended? Who among your companions has seen you use it in your sleep?",
+							"Some auraks favor a bright sash or an extravagant cape when traveling in their own shape. For someone accustomed to passing unnoticed, choosing what a stranger remembers about you can be a particular pleasure.",
+							{
+								"type": "table",
+								"caption": "Aurak Habits",
+								"colLabels": [
+									"1d6",
+									"Habit"
+								],
+								"colStyles": [
+									"col-1 text-center",
+									"col-11"
+								],
+								"rows": [
+									[
+										"1",
+										"I keep a running list of the things my companions want to do when the war ends."
+									],
+									[
+										"2",
+										"I can give a flawless briefing in a crowded hall. I have to rehearse an apology."
+									],
+									[
+										"3",
+										"I practice unfamiliar accents by ordering breakfast. I’ve had more than one innkeeper ask where my brother went."
+									],
+									[
+										"4",
+										"I polish a single scale on the back of my hand to remind me of a promise I made as a hatchling."
+									],
+									[
+										"5",
+										"I sketch the floor plan of every inn I visit in the margins of my journal. My friends add reviews of the food."
+									],
+									[
+										"6",
+										"I keep a sprig of rosemary in my collar. My companions assure me I smell like rosemary and sulfur."
+									]
+								]
+							}
+						]
+					}
+				],
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "internal",
+							"path": "bestiary/DSotDQ/Aurak Draconian.webp"
+						}
+					}
+				]
+			}
+		},
+		{
+			"name": "Baaz",
+			"source": "ARotL",
+			"raceName": "Metallic Draconian",
+			"raceSource": "ARotL",
+			"alias": [
+				"Baaz Draconian"
+			],
+			"skillProficiencies": [
+				{
+					"deception": true
+				}
+			],
+			"toolProficiencies": [
+				{
+					"disguise kit": true
+				}
+			],
+			"traitTags": [
+				"Natural Armor"
+			],
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Glide",
+					"entries": [
+						"When you fall at least 10 feet and aren’t wearing Heavy armor, you can take a {@variantrule Reaction|XPHB} to spread your wings. You take no damage from the fall and can glide horizontally up to a distance equal to your {@variantrule Speed|XPHB}."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Infiltrator",
+					"entries": [
+						"You have proficiency in the {@skill Deception|XPHB} skill and with the {@item Disguise Kit|XPHB}."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Petrifying Grip",
+					"entries": [
+						"When a creature within 5 feet of you hits you with a melee attack, you can take a {@variantrule Reaction|XPHB} to briefly turn your scales to stone. Reduce the damage you take by {@dice 1d10} plus your Constitution modifier (minimum reduction of 1). If the attacker is Large or smaller and the attack would deal Piercing or Slashing damage to you, the attacker’s {@variantrule Speed|XPHB} also becomes 0 until the start of its next turn.",
+						"You can use this trait a number of times equal to your {@variantrule Proficiency|XPHB|Proficiency Bonus}. You regain all expended uses when you finish a {@variantrule Long Rest|XPHB}."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Stone Scales",
+					"entries": [
+						"When you aren’t wearing armor, your base {@variantrule Armor Class|XPHB} equals 13 plus your Dexterity modifier. You can use a {@item Shield|XPHB} and still gain this benefit."
+					]
+				}
+			],
+			"hasFluff": true,
+			"hasFluffImages": true,
+			"fluff": {
+				"entries": [
+					"Baaz draconians have brass-colored scales, sharp teeth, clawed hands, and leathery wings that fold close against their backs. On open ground, a running baaz beats its wings in time with its strides. From a high ledge, those same wings can carry a baaz across a ravine.",
+					"Baaz make up much of the infantry of the Dragon Armies. Officers drill them in tight formations, but the first lesson a recruit learns from a veteran is how to leave enough room for a falling comrade. A dead baaz turns to stone in an instant, sometimes catching an enemy’s blade in the wound.",
+					"A baaz’s slow metabolism makes a little food and water go a long way. On a long march, some veterans tuck a spare ration into a new recruit’s pack before dawn. By the end of the campaign, the recruit usually knows who put it there.",
+					{
+						"type": "entries",
+						"name": "What Survives the March",
+						"entries": [
+							"A baaz who dies leaves little for friends to bury. In some companies, soldiers trade small belongings before a battle so someone will have a keepsake to carry home. A baaz might wear a dozen mismatched buttons on an otherwise immaculate coat.",
+							"Who gave you your first keepsake? What did you give them in return?",
+							{
+								"type": "table",
+								"caption": "Baaz Keepsakes",
+								"colLabels": [
+									"1d6",
+									"Keepsake"
+								],
+								"colStyles": [
+									"col-1 text-center",
+									"col-11"
+								],
+								"rows": [
+									[
+										"1",
+										"A brass button polished thin by the thumb of the soldier who taught me to hold a shield"
+									],
+									[
+										"2",
+										"A pair of dice, one of which always rolls a four. I’ve forgotten which one."
+									],
+									[
+										"3",
+										"A strip of blue cloth from a banner my company was ordered to burn"
+									],
+									[
+										"4",
+										"A wooden whistle carved to sound like the marsh birds near my clutchmate’s favorite campsite"
+									],
+									[
+										"5",
+										"A little book of insults in three languages, with careful notes on pronunciation"
+									],
+									[
+										"6",
+										"A tin cup with two names scratched into the bottom. I’m still looking for the other owner."
+									]
+								]
+							}
+						]
+					}
+				],
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "internal",
+							"path": "bestiary/DSotDQ/Baaz Draconian.webp"
+						}
+					}
+				]
+			}
+		},
+		{
+			"name": "Bozak",
+			"source": "ARotL",
+			"raceName": "Metallic Draconian",
+			"raceSource": "ARotL",
+			"alias": [
+				"Bozak Draconian"
+			],
+			"skillProficiencies": [
+				{
+					"choose": {
+						"from": [
+							"insight",
+							"intimidation",
+							"persuasion"
+						],
+						"count": 1
+					}
+				}
+			],
+			"traitTags": [
+				"Natural Armor"
+			],
+			"additionalSpells": [
+				{
+					"ability": {
+						"choose": [
+							"int",
+							"wis",
+							"cha"
+						]
+					},
+					"known": {
+						"1": [
+							"true strike|xphb#c"
+						]
+					},
+					"innate": {
+						"3": {
+							"daily": {
+								"1": [
+									"fog cloud|xphb"
+								]
+							}
+						},
+						"5": {
+							"daily": {
+								"1": [
+									"scorching ray|xphb"
+								]
+							}
+						}
+					}
+				}
+			],
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Bozak Magic",
+					"entries": [
+						"You know the {@spell True Strike|XPHB} cantrip. Starting at character level 3, you always have the {@spell Fog Cloud|xphb} spell prepared. Starting at character level 5, you also have the {@spell Scorching Ray|xphb} spell prepared at all times.",
+						"You can cast each of the two prepared spells once without a spell slot, and you regain the ability to cast that spell in this way when you finish a {@variantrule Long Rest|XPHB}. You can also cast either spell using any spell slots you have of the appropriate level.",
+						"Intelligence, Wisdom, or Charisma is your spellcasting ability for the spells you cast with this trait (choose when you select this species)."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Bronze Scales",
+					"entries": [
+						"When you aren’t wearing armor, your base {@variantrule Armor Class|XPHB} equals 13 plus your Dexterity modifier. You can use a {@item Shield|XPHB} and still gain this benefit."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Commanding Presence",
+					"entries": [
+						"You have proficiency in one of the following skills of your choice: {@skill Insight|XPHB}, {@skill Intimidation|XPHB}, or {@skill Persuasion|XPHB}."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Glide",
+					"entries": [
+						"When you fall at least 10 feet and aren’t wearing Heavy armor, you can take a {@variantrule Reaction|XPHB} to spread your wings. You take no damage from the fall and can glide horizontally up to a distance equal to your {@variantrule Speed|XPHB}."
+					]
+				}
+			],
+			"hasFluff": true,
+			"hasFluffImages": true,
+			"fluff": {
+				"entries": [
+					"Bronze scales cover a bozak draconian from the tips of its clawed fingers to the end of its tail. A pair of horns curls back from its brow, and broad, leathery wings let it glide from a rocky ledge or a fortress wall. Like other draconians, bozaks can march for days on meager provisions.",
+					"In the Dragon Armies, bozaks often lead companies of draconian infantry. Their sorcery comes as naturally to them as spreading their wings. A bozak might draw a curtain of fog across a river crossing to hide the advance of its soldiers, then send streaks of fire across the water to signal the attack.",
+					{
+						"type": "entries",
+						"name": "The Habits of Command",
+						"entries": [
+							"Some bozaks keep a small pouch of stones, buttons, and carved figures to lay out a plan on any patch of level ground. A bozak who has spent years in command might still reach for that pouch when friends disagree over the best way to get a stubborn mule onto a ferry.",
+							"If you once led soldiers, consider whose advice you sought before giving an order. What did that person teach you that you still put to use?",
+							{
+								"type": "table",
+								"caption": "Lessons from the Ranks",
+								"colLabels": [
+									"1d6",
+									"Lesson"
+								],
+								"colStyles": [
+									"col-1 text-center",
+									"col-11"
+								],
+								"rows": [
+									[
+										"1",
+										"A good map shows the road. A good scout knows which farmer owns the gate across it."
+									],
+									[
+										"2",
+										"Give the youngest recruit a chance to speak before the officers make up their minds."
+									],
+									[
+										"3",
+										"Always walk the route you’ve chosen for a retreat. I once led thirty soldiers to the wrong side of a millpond."
+									],
+									[
+										"4",
+										"If the fog is yours, see that everyone knows whose whistle to follow."
+									],
+									[
+										"5",
+										"One well-placed arrow can cut the rope that holds a drawbridge up. Pick your target before you draw."
+									],
+									[
+										"6",
+										"Learn the names of the people who mend your boots. You’ll owe them more miles than you’ll ever walk on your own."
+									]
+								]
+							}
+						]
+					}
+				],
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://5e.tools/img/bestiary/DSotDQ/Bozak%20Draconian.webp"
+						}
+					}
+				]
+			}
+		},
+		{
+			"name": "Kapak",
+			"source": "ARotL",
+			"raceName": "Metallic Draconian",
+			"raceSource": "ARotL",
+			"alias": [
+				"Kapak Draconian"
+			],
+			"skillProficiencies": [
+				{
+					"stealth": true
+				}
+			],
+			"toolProficiencies": [
+				{
+					"poisoner's kit": true
+				}
+			],
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Glide",
+					"entries": [
+						"When you fall at least 10 feet and aren’t wearing Heavy armor, you can take a {@variantrule Reaction|XPHB} to spread your wings. You take no damage from the fall and can glide horizontally up to a distance equal to your {@variantrule Speed|XPHB}."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Silent Hunter",
+					"entries": [
+						"You have proficiency in {@skill Stealth|XPHB} and with {@item Poisoner's Kit|XPHB|Poisoner's Kits}."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Toxic Glands",
+					"entries": [
+						"As a {@variantrule Bonus Action|XPHB}, you can use your saliva to produce one of the following effects.",
+						{
+							"type": "list",
+							"style": "list-hang-notitle",
+							"items": [
+								{
+									"type": "item",
+									"name": "Healing Saliva.",
+									"entry": "You touch yourself or another creature within 5 feet of you. The target regains {@variantrule Hit Points|XPHB} equal to {@dice 1d6} plus your {@variantrule Proficiency|XPHB|Proficiency Bonus}. Starting at character level 5, you can also end the {@condition Poisoned|XPHB} condition on the target."
+								},
+								{
+									"type": "item",
+									"name": "Venomous Saliva.",
+									"entry": "You coat one weapon or piece of ammunition you’re holding with venom. The next time you hit a creature with the coated item within 1 minute, the target takes an extra {@damage 1d6} Poison damage and must succeed on a Constitution saving throw (DC 8 plus your Constitution modifier and {@variantrule Proficiency|XPHB|Proficiency Bonus}) or have the {@condition Poisoned|XPHB} condition until the end of your next turn. Using this option again ends the previous coating."
+								}
+							]
+						},
+						"You can use this trait a number of times equal to your {@variantrule Proficiency|XPHB|Proficiency Bonus}, and you regain all expended uses when you finish a {@variantrule Long Rest|XPHB}."
+					]
+				}
+			],
+			"hasFluff": true,
+			"hasFluffImages": true,
+			"fluff": {
+				"entries": [
+					"Kapak draconians have copper-colored scales, slender limbs, and leathery wings that fold close against their backs. Glands beneath their jaws produce two kinds of saliva. One can close a wound in moments. The other can leave a soldier too sick to hold a shield steady.",
+					"The Dragon Armies send kapaks ahead of their columns to scout crossings, silence sentries, and ambush messengers. A kapak might spend a night tucked beneath a bridge, learning the sound of each guard’s footfalls on the planks overhead.",
+					{
+						"type": "entries",
+						"name": "A Scout’s Promise",
+						"entries": [
+							"Some kapak scouts carry a strip of white cloth tied around one wrist. Before approaching a wounded stranger, they bind their weapon hand with the cloth and offer the other hand palm up. Even then, it takes a brave soul to let a kapak lick a wound.",
+							"Who first trusted you to tend their wounds? What did they see in you that others missed?",
+							{
+								"type": "table",
+								"caption": "Kapak Habits",
+								"colLabels": [
+									"1d6",
+									"Habit"
+								],
+								"colStyles": [
+									"col-1 text-center",
+									"col-11"
+								],
+								"rows": [
+									[
+										"1",
+										"I can tell my companions apart by the sound of their footsteps."
+									],
+									[
+										"2",
+										"I sleep beneath my bed whenever the room has a window facing the street."
+									],
+									[
+										"3",
+										"I keep a little tin of mint leaves. People seem to appreciate it when I dress their wounds."
+									],
+									[
+										"4",
+										"I tie a copper wire around the shaft of every arrow I recover. One has seven rings."
+									],
+									[
+										"5",
+										"I sketch the far bank of every river I cross, just in case I have to find my way back in the dark."
+									],
+									[
+										"6",
+										"I wear a little bell in crowded inns. I got tired of people spilling their drinks when I spoke."
+									]
+								]
+							}
+						]
+					}
+				],
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://5e.tools/img/bestiary/DSotDQ/Kapak%20Draconian.webp"
+						}
+					}
+				]
+			}
+		},
+		{
+			"name": "Sivak",
+			"source": "ARotL",
+			"raceName": "Metallic Draconian",
+			"raceSource": "ARotL",
+			"alias": [
+				"Sivak Draconian"
+			],
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Blend",
+					"entries": [
+						"When you make a Dexterity ({@skill Stealth|XPHB}) check while in your true form, you can change the color of your scales to gain {@variantrule Advantage|XPHB} on the check.",
+						"You can use this trait a number of times equal to your {@variantrule Proficiency|XPHB|Proficiency Bonus}, and you regain all expended uses when you finish a {@variantrule Long Rest|XPHB}."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Borrowed Form",
+					"entries": [
+						"As a {@action Magic|XPHB} action, you can touch the body of a Small or Medium Humanoid that died within the past minute. You magically assume that Humanoid’s appearance, size, and voice for 1 hour.",
+						"Your equipment doesn’t change, and you gain none of the Humanoid’s memories or abilities. Your game statistics otherwise remain unchanged, except that you can’t use your Flight or Glide traits in this form.",
+						"You revert to your true form early if you die or if you take a {@variantrule Bonus Action|XPHB} to do so. Once you assume a borrowed form, you can’t do so again until you finish a {@variantrule Long Rest|XPHB}."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Glide",
+					"entries": [
+						"When you fall at least 10 feet and aren’t wearing Heavy armor, you can take a {@variantrule Reaction|XPHB} to spread your wings. You take no damage from the fall and can glide horizontally up to a distance equal to your {@variantrule Speed|XPHB}."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Flight",
+					"entries": [
+						"Starting at character level 5, you can take a {@variantrule Bonus Action|XPHB} while you aren’t wearing Heavy armor to gain a {@variantrule Fly Speed|XPHB} equal to your {@variantrule Speed|XPHB} for 1 minute. The effect ends early if you don Heavy armor, assume a borrowed form, or have the {@condition Incapacitated|XPHB} condition.",
+						"Once you use this trait, you can’t use it again until you finish a {@variantrule Long Rest|XPHB}."
+					]
+				}
+			],
+			"hasFluff": true,
+			"hasFluffImages": true,
+			"fluff": {
+				"entries": [
+					"Sivaks are the largest of the draconians in the Dragon Armies. Their broad wings can carry them over a fortress wall, and their silver scales can take on the mottled gray of weathered stone. A sentry watching the road below might never notice the sivak clinging to the battlements overhead.",
+					"The Dragon Highlords prize sivaks for their ability to assume the likeness of the recently dead. A borrowed face can get a sivak through a guarded gate. Getting past the guard’s friends in the mess hall takes careful preparation and a good ear for gossip.",
+					{
+						"type": "entries",
+						"name": "A Familiar Face",
+						"entries": [
+							"Some sivaks keep a record of every identity they’ve assumed. Beside each name, a sivak might jot down a detail learned from someone who knew the deceased. A few of these journals eventually find their way into the hands of surviving relatives.",
+							"Whose face do you remember most clearly? What did you learn about that person after you’d taken their shape?",
+							{
+								"type": "table",
+								"caption": "Borrowed Lives",
+								"colLabels": [
+									"1d6",
+									"What Happened While You Wore Another Face?"
+								],
+								"colStyles": [
+									"col-1 text-center",
+									"col-11"
+								],
+								"rows": [
+									[
+										"1",
+										"A guard waved me through the gate, then ran after me with the lunch I’d forgotten."
+									],
+									[
+										"2",
+										"A prisoner recognized my face and begged me to keep a promise. I’m still trying to find out what it was."
+									],
+									[
+										"3",
+										"I was handed a folded letter and told I’d finally been granted leave to go home."
+									],
+									[
+										"4",
+										"A little dog followed me all the way back to camp. It stayed when I changed back."
+									],
+									[
+										"5",
+										"A whole tavern raised a toast to me. I spent the rest of the hour trying to learn what I’d done."
+									],
+									[
+										"6",
+										"An old woman took one look at me and said, “You have his face. Tell me how he died.”"
+									]
+								]
+							}
+						]
+					}
+				],
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://5e.tools/img/bestiary/DSotDQ/Sivak%20Draconian.webp"
+						}
+					}
+				]
+			}
+		},
+		{
+			"name": "Flame",
+			"source": "ARotL",
+			"raceName": "Noble Draconian",
+			"raceSource": "ARotL",
+			"alias": [
+				"Flame Draconian"
+			],
+			"resist": [
+				"fire"
+			],
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Fire Breath",
+					"entries": [
+						"Once on each of your turns when you take the {@action Attack|XPHB} action, you can replace one of your attacks with an exhalation of fire in a 15-foot {@variantrule Cone [Area of Effect]|XPHB|Cone}. The Cone increases to 30 feet while your Draconic Fury is active.",
+						"Each creature in the Cone makes a Dexterity saving throw (DC 8 plus your Constitution modifier and {@variantrule Proficiency|XPHB|Proficiency Bonus}). A creature takes {@damage 1d8} Fire damage on a failed save or half as much damage on a successful one. The damage increases to {@damage 2d8} at character level 5, {@damage 3d8} at level 11, and {@damage 4d8} at level 17.",
+						"You can use this trait twice, and you regain all expended uses when you finish a {@variantrule Long Rest|XPHB}."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Fire Resistance",
+					"entries": [
+						"You have {@variantrule Resistance|XPHB} to Fire damage."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Draconic Fury",
+					"entries": [
+						"Starting at character level 5, you can take a {@variantrule Bonus Action|XPHB} to unleash your fury for 1 minute. For the duration, your {@variantrule Speed|XPHB} increases by 10 feet, and you have a {@variantrule Fly Speed|XPHB} equal to your Speed while you aren’t wearing Heavy armor.",
+						"When you unleash your fury, you can also become Large for the duration if you’re in a big enough space. Anything you’re wearing or carrying changes size with you.",
+						"Your fury ends early if you have the {@condition Incapacitated|XPHB} condition or if you end it (no action required). Once you use this trait, you can’t use it again until you finish a {@variantrule Long Rest|XPHB}."
+					]
+				}
+			],
+			"hasFluff": true,
+			"hasFluffImages": true,
+			"fluff": {
+				"entries": [
+					"Flame draconians are broad-shouldered noble draconians with red scales and powerful wings. When a flame draconian’s temper rises, a glow like the embers of a forge shines between their teeth. In the heat of battle, even a veteran who knows to watch for that glow can misjudge how far the flames will reach.",
+					"The servants of Takhisis trained flame draconians to fight with greatswords and to break enemy formations from the air. Some who escaped the Dragon Armies now fly ahead of refugee columns, scouting the roads for ambushes. A single ration can sustain a flame draconian for days, leaving more food for the travelers in their care.",
+					{
+						"type": "entries",
+						"name": "A Place at the Hearth",
+						"entries": [
+							"A flame draconian can scatter a patrol with a single breath. Earning a place by a stranger’s hearth can take considerably longer. Who first welcomed you in, and what did you leave in their keeping?",
+							{
+								"type": "table",
+								"caption": "The First Safe Door",
+								"colLabels": [
+									"1d6",
+									"Who Offered You Shelter?"
+								],
+								"colStyles": [
+									"col-1 text-center",
+									"col-11"
+								],
+								"rows": [
+									[
+										"1",
+										"A village smith who hammered out a bronze clasp so I could fasten a cloak around my wings."
+									],
+									[
+										"2",
+										"A ferryman who knew the price on my head. He charged me the usual fare."
+									],
+									[
+										"3",
+										"A beekeeper who let me sleep above the hives. Anyone coming up the path had to pass the geese first."
+									],
+									[
+										"4",
+										"A wounded Knight of Solamnia who insisted that anyone strong enough to carry him home could stay for supper."
+									],
+									[
+										"5",
+										"A kender who wanted to know how far I could glide. We spent three afternoons measuring."
+									],
+									[
+										"6",
+										"A family of charcoal burners who taught me to read the wind by watching the smoke from their kilns."
+									]
+								]
+							}
+						]
+					}
+				],
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://i.imgur.com/duNnMVF.png"
+						}
+					}
+				]
+			}
+		},
+		{
+			"name": "Frost",
+			"source": "ARotL",
+			"raceName": "Noble Draconian",
+			"raceSource": "ARotL",
+			"alias": [
+				"Frost Draconian"
+			],
+			"resist": [
+				"cold"
+			],
+			"traitTags": [
+				"Natural Armor"
+			],
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Rime Shards",
+					"entries": [
+						"Immediately after a creature within 10 feet of you hits you with an attack roll, you can take a {@variantrule Reaction|XPHB} to scatter shards of ice from your scales. Each creature of your choice in a 10-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} originating from you makes a Dexterity saving throw (DC 8 plus your Constitution modifier and {@variantrule Proficiency|XPHB|Proficiency Bonus}).",
+						"On a failed save, a creature takes {@damage 1d6} Cold damage, and its {@variantrule Speed|XPHB} decreases by 10 feet until the start of your next turn. On a successful save, a creature takes half as much damage, and its Speed is unaffected.",
+						"The damage increases to {@damage 2d6} at character level 5, {@damage 3d6} at level 11, and {@damage 4d6} at level 17.",
+						"You can use this trait twice, and you regain all expended uses when you finish a {@variantrule Long Rest|XPHB}."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Winter Scales",
+					"entries": [
+						"You have {@variantrule Resistance|XPHB} to Cold damage. When you aren’t wearing armor, your base {@variantrule Armor Class|XPHB} equals 13 plus your Dexterity modifier. You can use a {@item Shield|XPHB} and still gain this benefit."
+					]
+				}
+			],
+			"hasFluff": true,
+			"hasFluffImages": true,
+			"fluff": {
+				"entries": [
+					"Frost draconians are noble draconians with white scales and broad, leathery wings. A thin crust of ice forms along the ridges of their scales. A sharp blow can send that ice flying in all directions, and a frost draconian learns early how to spare a companion standing close by.",
+					"When a frost draconian dies, their body freezes solid and shatters. Some carry a small brass plate stamped with their name, the name of their clutch, and instructions for anyone who finds it in the snow.",
+					{
+						"type": "entries",
+						"name": "On Watch",
+						"entries": [
+							"A frost draconian can spend a long winter night on sentry duty with little food and a good view of the road. Think of a night when you broke orders to investigate something the rest of your patrol dismissed. What did you find when you left your post?",
+							{
+								"type": "table",
+								"caption": "The Night I Left My Post",
+								"colLabels": [
+									"1d6",
+									"What Caught My Attention"
+								],
+								"colStyles": [
+									"col-1 text-center",
+									"col-11"
+								],
+								"rows": [
+									[
+										"1",
+										"Boot prints leading into camp. The snow piled up at the heels told me someone had walked out backward."
+									],
+									[
+										"2",
+										"A ladle scraping the bottom of the soup pot. I’d watched the cook pack it away hours earlier."
+									],
+									[
+										"3",
+										"Three white feathers tied to a branch. My clutchmate and I invented that signal when we were hatchlings."
+									],
+									[
+										"4",
+										"A dog wagging its tail at an empty stretch of road."
+									],
+									[
+										"5",
+										"A second set of stars reflected in the river. Someone had lit lanterns under the bridge."
+									],
+									[
+										"6",
+										"A child in an oversized helmet who knew the countersign for tomorrow night."
+									]
+								]
+							}
+						]
+					}
+				],
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://i.imgur.com/5cmMllF.png"
+						}
+					}
+				]
+			}
+		},
+		{
+			"name": "Lightning",
+			"source": "ARotL",
+			"raceName": "Noble Draconian",
+			"raceSource": "ARotL",
+			"alias": [
+				"Lightning Draconian"
+			],
+			"additionalSpells": [
+				{
+					"ability": {
+						"choose": [
+							"int",
+							"wis",
+							"cha"
+						]
+					},
+					"known": {
+						"1": [
+							"shocking grasp|xphb#c"
+						]
+					}
+				}
+			],
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Charged Touch",
+					"entries": [
+						"You know the {@spell Shocking Grasp|XPHB} cantrip. Intelligence, Wisdom, or Charisma is your spellcasting ability for it (choose when you select this species)."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Storm Strike",
+					"entries": [
+						"Once on each of your turns when you hit a creature within 5 feet of you with a melee attack roll, you can use one of the following options.",
+						{
+							"type": "list",
+							"style": "list-hang-notitle",
+							"items": [
+								{
+									"type": "item",
+									"name": "Arcing Smite.",
+									"entry": "The target takes an extra {@damage 1d8} Lightning damage. You can also deal {@damage 1d8} Lightning damage to one other creature you can see within 10 feet of the target."
+								},
+								{
+									"type": "item",
+									"name": "Tail Sweep.",
+									"entry": "If the target is Large or smaller, you knock it down with your tail. The target has the {@condition Prone|XPHB} condition."
+								}
+							]
+						},
+						"You can use this trait twice, and you regain all expended uses when you finish a {@variantrule Long Rest|XPHB}."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Storm Wings",
+					"entries": [
+						"Starting at character level 5, you can take a {@variantrule Bonus Action|XPHB} to empower your wings for 1 minute. For the duration, your {@variantrule Speed|XPHB} increases by 10 feet, and you have a {@variantrule Fly Speed|XPHB} equal to your Speed while you aren’t wearing Heavy armor.",
+						"When you activate this trait, you can also become Large for the duration if you’re in a big enough space. Anything you’re wearing or carrying changes size with you.",
+						"The effect ends early if you have the {@condition Incapacitated|XPHB} condition or if you end it (no action required). Once you use this trait, you can’t use it again until you finish a {@variantrule Long Rest|XPHB}."
+					]
+				}
+			],
+			"hasFluff": true,
+			"hasFluffImages": true,
+			"fluff": {
+				"entries": [
+					"Lightning draconians are noble draconians with blue scales, broad wings, and long, muscular tails. When a lightning draconian draws a blade, sparks sometimes dance along its edge. In close quarters, a quick sweep of the tail can put an opponent on the ground before the first spark fades.",
+					"Some lightning draconians take up the sword in service to a god. Others swear their first oath to a single person. Among a few scattered bands, the one who receives such a promise knots a cord around the draconian’s sword hilt. A veteran might carry a dozen cords, each tied by a different hand.",
+					{
+						"type": "entries",
+						"name": "The Knotted Cord",
+						"entries": [
+							"Whose cord have you carried the longest? Roll on the Unfinished Oaths table or choose a promise that still binds you.",
+							{
+								"type": "table",
+								"caption": "Unfinished Oaths",
+								"colLabels": [
+									"1d6",
+									"Oath"
+								],
+								"colStyles": [
+									"col-1 text-center",
+									"col-11"
+								],
+								"rows": [
+									[
+										"1",
+										"I promised a dying courier I’d deliver her last letter. The address is a ruined tower in the middle of the Vingaard River."
+									],
+									[
+										"2",
+										"I swore to bring every member of my patrol home. Two of them have since joined the Dragon Armies."
+									],
+									[
+										"3",
+										"I gave a prisoner my word that I’d hear both sides of the story. Then I learned who’d accused him."
+									],
+									[
+										"4",
+										"I promised a village that its bell would ring again. I carry the clapper on my belt."
+									],
+									[
+										"5",
+										"I vowed to stand guard at a wedding. The couple parted ways years ago, but each still writes to ask about the other."
+									],
+									[
+										"6",
+										"I swore to protect the first person who called me a friend. She’s a kender who collects dragon teeth."
+									]
+								]
+							}
+						]
+					}
+				],
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://i.imgur.com/KpWrRAA.png"
+						}
+					}
+				]
+			}
+		},
+		{
+			"name": "Vapor",
+			"source": "ARotL",
+			"raceName": "Noble Draconian",
+			"raceSource": "ARotL",
+			"alias": [
+				"Vapor Draconian"
+			],
+			"traitTags": [
+				"Natural Armor"
+			],
+			"additionalSpells": [
+				{
+					"name": "Air",
+					"ability": {
+						"choose": [
+							"int",
+							"wis",
+							"cha"
+						]
+					},
+					"known": {
+						"1": [
+							"acid splash|xphb#c",
+							"elementalism|xphb#c"
+						]
+					},
+					"innate": {
+						"3": {
+							"daily": {
+								"1": [
+									"fog cloud|xphb"
+								]
+							}
+						},
+						"5": {
+							"daily": {
+								"1": [
+									"gust of wind|xphb"
+								]
+							}
+						}
+					}
+				},
+				{
+					"name": "Animal",
+					"ability": {
+						"choose": [
+							"int",
+							"wis",
+							"cha"
+						]
+					},
+					"known": {
+						"1": [
+							"acid splash|xphb#c",
+							"guidance|xphb#c"
+						]
+					},
+					"innate": {
+						"3": {
+							"daily": {
+								"1": [
+									"speak with animals|xphb"
+								]
+							}
+						},
+						"5": {
+							"daily": {
+								"1": [
+									"enhance ability|xphb"
+								]
+							}
+						}
+					}
+				},
+				{
+					"name": "Earth",
+					"ability": {
+						"choose": [
+							"int",
+							"wis",
+							"cha"
+						]
+					},
+					"known": {
+						"1": [
+							"acid splash|xphb#c",
+							"blade ward|xphb#c"
+						]
+					},
+					"innate": {
+						"3": {
+							"daily": {
+								"1": [
+									"thunderwave|xphb"
+								]
+							}
+						},
+						"5": {
+							"daily": {
+								"1": [
+									"spike growth|xphb"
+								]
+							}
+						}
+					}
+				},
+				{
+					"name": "Plant",
+					"ability": {
+						"choose": [
+							"int",
+							"wis",
+							"cha"
+						]
+					},
+					"known": {
+						"1": [
+							"acid splash|xphb#c",
+							"druidcraft|xphb#c"
+						]
+					},
+					"innate": {
+						"3": {
+							"daily": {
+								"1": [
+									"entangle|xphb"
+								]
+							}
+						},
+						"5": {
+							"daily": {
+								"1": [
+									"pass without trace|xphb"
+								]
+							}
+						}
+					}
+				}
+			],
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Mystic Domain",
+					"entries": [
+						"You know the {@spell Acid Splash|XPHB} cantrip. When you select this species, choose a domain from the Mystic Domains table. You also know the cantrip listed for that domain.",
+						"When you reach a character level specified in the Mystic Domains table, you gain the corresponding spell for your domain and always have it prepared. You can cast each of these spells once without a spell slot, and you regain the ability to cast that spell in this way when you finish a {@variantrule Long Rest|XPHB}. You can also cast either spell using any spell slots you have of the appropriate level.",
+						"Intelligence, Wisdom, or Charisma is your spellcasting ability for the spells you cast with this trait (choose when you select this species).",
+						{
+							"type": "table",
+							"caption": "Mystic Domains",
+							"colLabels": [
+								"Domain",
+								"Cantrip",
+								"Level 3",
+								"Level 5"
+							],
+							"colStyles": [
+								"col-2",
+								"col-3",
+								"col-3",
+								"col-4"
+							],
+							"rows": [
+								[
+									"Air",
+									"{@spell Elementalism|XPHB}",
+									"{@spell Fog Cloud|XPHB}",
+									"{@spell Gust of Wind|XPHB}"
+								],
+								[
+									"Animal",
+									"{@spell Guidance|XPHB}",
+									"{@spell Speak with Animals|XPHB}",
+									"{@spell Enhance Ability|XPHB}"
+								],
+								[
+									"Earth",
+									"{@spell Blade Ward|XPHB}",
+									"{@spell Thunderwave|XPHB}",
+									"{@spell Spike Growth|XPHB}"
+								],
+								[
+									"Plant",
+									"{@spell Druidcraft|XPHB}",
+									"{@spell Entangle|XPHB}",
+									"{@spell Pass without Trace|XPHB}"
+								]
+							]
+						}
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Natural Armor",
+					"entries": [
+						"When you aren’t wearing armor, your base {@variantrule Armor Class|XPHB} equals 13 plus your Dexterity modifier. You can use a {@item Shield|XPHB} and still gain this benefit."
+					]
+				}
+			],
+			"hasFluff": true,
+			"hasFluffImages": true,
+			"fluff": {
+				"entries": [
+					"Vapor draconians are green-scaled noble draconians with leathery wings and thick, overlapping scales. A wisp of pale mist sometimes escapes a vapor draconian’s nostrils as they work magic. When a vapor draconian dies, their flesh dissolves into a cloud of corrosive vapor that pits steel and strips the leaves from nearby branches.",
+					"Vapor draconians draw magic from within themselves. Many discover how to call on that power by paying close attention to one part of the natural world. Two mystics might spend a morning beside the same stream. One follows the flight of a kingfisher, while the other feels the current shifting the gravel underfoot.",
+					{
+						"type": "entries",
+						"name": "The First Sign",
+						"entries": [
+							"What happened the first time the world seemed to answer you? Roll on the First Signs table or choose an event that drew you to your domain.",
+							{
+								"type": "table",
+								"caption": "First Signs",
+								"colLabels": [
+									"1d6",
+									"Sign"
+								],
+								"colStyles": [
+									"col-1 text-center",
+									"col-11"
+								],
+								"rows": [
+									[
+										"1",
+										"The fog parted just wide enough for me to see a bowstring drawn between the reeds."
+									],
+									[
+										"2",
+										"A fox led me to a hunter caught in his own snare. It stayed until I cut him free."
+									],
+									[
+										"3",
+										"I felt hoofbeats through the soles of my feet a full minute before the sentries heard them."
+									],
+									[
+										"4",
+										"A pear tree blossomed in the snow. I recognized the scent from a place I’d only ever dreamed of."
+									],
+									[
+										"5",
+										"Every bird in the marsh called out the same name. It was mine."
+									],
+									[
+										"6",
+										"A stone split in my hand. Inside was the imprint of a leaf from the tree above me."
+									]
+								]
+							}
+						]
+					}
+				],
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://i.imgur.com/ZyB5RKJ.png"
+						}
+					}
+				]
+			}
+		},
+		{
+			"name": "Venom",
+			"source": "ARotL",
+			"raceName": "Noble Draconian",
+			"raceSource": "ARotL",
+			"alias": [
+				"Venom Draconian"
+			],
+			"skillProficiencies": [
+				{
+					"stealth": true
+				}
+			],
+			"traitTags": [
+				"Natural Weapon"
+			],
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Patient Hunter",
+					"entries": [
+						"You have proficiency in the {@skill Stealth|XPHB} skill.",
+						"Once on your first turn of each combat, when you hit a creature within 30 feet of yourself with a weapon, you can deal an extra {@damage 1d6} damage of the weapon’s type if you had {@variantrule Advantage|XPHB} on the attack roll or the target hasn’t yet taken a turn in this combat."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Venomous Bite",
+					"entries": [
+						"Your bite counts as a Simple Melee weapon with the {@itemProperty F|XPHB|Finesse} property, and you have proficiency with it. On a hit, it deals Piercing damage equal to {@damage 1d6} plus your Strength or Dexterity modifier.",
+						"Once on each of your turns when you hit a creature with your bite, you can inject venom. The target takes an extra {@damage 1d6} Poison damage and can’t take {@variantrule Reaction|XPHB|Reactions} until the start of your next turn. A creature with Immunity to Poison damage is unaffected by the venom.",
+						"You can inject venom a number of times equal to your {@variantrule Proficiency|XPHB|Proficiency Bonus}, and you regain all expended uses when you finish a {@variantrule Long Rest|XPHB}.",
+						"You are immune to the venom of all venom draconians, including your own."
+					]
+				}
+			],
+			"hasFluff": true,
+			"hasFluffImages": true,
+			"fluff": {
+				"entries": [
+					"Venom draconians are black-scaled noble draconians with folding wings and a pair of hollow fangs. They can bite without releasing venom, a distinction young draconians learn to make long before their first hunt. Their own venom is harmless to others of their kind.",
+					"When a venom draconian dies, their body dissolves into a pool of acid. Some scouts scratch their names into the shafts of their arrows and leave one high in the fork of a tree before undertaking a dangerous mission. A returning scout collects the arrow on the way home.",
+					{
+						"type": "entries",
+						"name": "The Long Watch",
+						"entries": [
+							"A patient observer can learn a great deal about a stranger. Roll on the Quiet Discoveries table or choose a detail that made you reconsider an assignment.",
+							{
+								"type": "table",
+								"caption": "Quiet Discoveries",
+								"colLabels": [
+									"1d6",
+									"What I Noticed"
+								],
+								"colStyles": [
+									"col-1 text-center",
+									"col-11"
+								],
+								"rows": [
+									[
+										"1",
+										"The captain of the watch hums the same lullaby my clutchmate used to sing."
+									],
+									[
+										"2",
+										"The ferryman makes one last crossing after midnight. He takes no passengers and comes back with wet boots."
+									],
+									[
+										"3",
+										"The baker leaves a loaf on the sill of an empty house. By dawn, the loaf is gone."
+									],
+									[
+										"4",
+										"The sentry at the east gate is slowly teaching a crow to say his replacement’s name."
+									],
+									[
+										"5",
+										"The prisoner in the tower taps out a tune on the bars. Every evening, someone in the barracks plays the next verse."
+									],
+									[
+										"6",
+										"The scout I’ve been following for three days has started leaving me the dry half of each campsite."
+									]
+								]
+							}
+						]
+					}
+				],
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://i.imgur.com/JR8ew2q.png"
+						}
+					}
+				]
+			}
+		}
+	],
 	"subclass": [
 		{
 			"name": "Lunar Sorcery",
