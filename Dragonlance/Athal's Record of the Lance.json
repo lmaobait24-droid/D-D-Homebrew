@@ -1161,8 +1161,724 @@
 					}
 				]
 			}
+		},
+		{
+			"name": "Irda",
+			"source": "ARotL",
+			"edition": "one",
+			"creatureTypes": [
+				"humanoid"
+			],
+			"size": [
+				"M"
+			],
+			"speed": 30,
+			"darkvision": 60,
+			"skillProficiencies": [
+				{
+					"choose": {
+						"from": [
+							"arcana",
+							"history",
+							"religion"
+						],
+						"count": 1
+					}
+				}
+			],
+			"additionalSpells": [
+				{
+					"ability": {
+						"choose": [
+							"int",
+							"wis",
+							"cha"
+						]
+					},
+					"known": {
+						"1": [
+							"minor illusion|xphb#c"
+						]
+					},
+					"innate": {
+						"3": {
+							"daily": {
+								"1": [
+									"comprehend languages|xphb"
+								]
+							}
+						},
+						"5": {
+							"daily": {
+								"1": [
+									"detect thoughts|xphb"
+								]
+							}
+						}
+					}
+				}
+			],
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Ancient Knowledge",
+					"entries": [
+						"You have proficiency in one of the following skills of your choice: {@skill Arcana|XPHB}, {@skill History|XPHB}, or {@skill Religion|XPHB}."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Darkvision",
+					"entries": [
+						"You have {@sense Darkvision|XPHB} with a range of 60 feet."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Irda Magic",
+					"entries": [
+						"You know the {@spell Minor Illusion|XPHB} cantrip. Starting at character level 3, you always have the {@spell Comprehend Languages|XPHB} spell prepared. Starting at character level 5, you also have the {@spell Detect Thoughts|XPHB} spell prepared at all times.",
+						"You can cast each of the two prepared spells once without a spell slot, and you regain the ability to cast that spell in this way when you finish a {@variantrule Long Rest|XPHB}. You can also cast either spell using any spell slots you have of the appropriate level.",
+						"Intelligence, Wisdom, or Charisma is your spellcasting ability for the spells you cast with this trait (choose when you select this species)."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Shapechanger",
+					"entries": [
+						"As a {@action Magic|XPHB} action, you can transform your appearance and voice. You determine the details of the transformation, including your coloration, hair length, sex, height, and weight. You can also change your size between Small and Medium. You can make yourself appear as a member of another Humanoid species, though you must retain the same basic arrangement of limbs. You can't duplicate the appearance of an individual you've never seen.",
+						"Aside from your size, your game statistics remain unchanged, and none of your equipment is transformed. You remain in your new form until you take a {@action Magic|XPHB} action to assume another form or return to your true form, or until you die."
+					]
+				}
+			],
+			"hasFluff": true,
+			"hasFluffImages": true,
+			"fluff": {
+				"entries": [
+					"Among the eldest peoples of Krynn, the Irda, also known as high ogres, are the descendants of a civilization that flourished long before the rise of the great elven kingdoms. Their ancestors, the Abaqua, once ruled vast stretches of Ansalon, commanding powerful magic and holding countless humans in bondage.",
+					"During the Age of Dreams, an ogre governor named Igrane rejected the cruelty of his people and led his followers away from their ancient empire. In doing so, they escaped the terrible transformation that befell their kin. The descendants of those who followed Igrane became the Irda, preserving much of the grace, intellect, and magical talent of the first ogres.",
+					"Irda are tall and slender, with finely sculpted features and skin ranging from deep sea green to midnight blue. Most have black hair, though some possess hair of silver, white, or pale gold. Their eyes are commonly silver, emerald green, or deep blue. An Irda's voice is rich and melodious, and even the simplest conversation can carry the measured cadence of a recited poem.",
+					{
+						"type": "entries",
+						"name": "The Hidden Isle",
+						"entries": [
+							"Far to the north of Ansalon, the Irda dwell on a secluded island concealed by powerful illusions. Sailors who approach its shores see little of interest, unaware of the elegant dwellings, sculpted gardens, and ancient repositories of knowledge hidden beyond the enchantments.",
+							"Most Irda treasure solitude. An individual might spend decades cultivating a garden, perfecting a musical composition, or studying a single passage of the Irdanaith, the sacred account of their people's history and faith.",
+							"The Irda speak an ancient language known as Kolshet, or High Ogre. Those who travel abroad often learn several additional languages, taking great care to master the regional accents and peculiar expressions of the people they encounter."
+						]
+					},
+					{
+						"type": "entries",
+						"name": "A Thousand Faces",
+						"entries": [
+							"The ability to assume another shape comes naturally to the Irda. From childhood, they practice changing their features, experimenting with unfamiliar voices, and adopting the mannerisms of other peoples.",
+							"An Irda traveling through Ansalon might maintain several identities over the course of a lifetime. A respected Qualinesti scholar, an elderly human merchant, and a wandering Kender storyteller might all be the same individual.",
+							"Few inhabitants of Ansalon have knowingly encountered an Irda. Those familiar with the legends often regard them with suspicion, while many ogres consider them traitors to their ancient ancestors. Revealing one's true appearance to a companion is consequently an extraordinary gesture of trust."
+						]
+					},
+					{
+						"type": "entries",
+						"name": "Irda Adventurers",
+						"entries": [
+							"The outbreak of the War of the Lance has given some Irda reason to abandon their seclusion. Ancient ruins have fallen into the hands of the Dragon Armies, and relics belonging to the first ogres have begun to surface after thousands of years.",
+							"Consider what compelled your Irda character to leave the safety of their homeland. You can roll on the Irda Motivations table or choose an entry to inspire your character.",
+							{
+								"type": "table",
+								"caption": "Irda Motivations",
+								"colLabels": [
+									"1d6",
+									"Motivation"
+								],
+								"colStyles": [
+									"col-1 text-center",
+									"col-11"
+								],
+								"rows": [
+									[
+										"1",
+										"An ancient Abaqua relic has fallen into the hands of a Dragon Highlord. I have been entrusted with its recovery."
+									],
+									[
+										"2",
+										"I have spent decades studying humanity through books. Within a week of meeting humans, I discovered how much those books got wrong."
+									],
+									[
+										"3",
+										"An Irda I love left our island many years ago. The last letter I received from them bore the seal of a Solamnic knight."
+									],
+									[
+										"4",
+										"I believe the return of the gods is foretold in a forgotten passage of the Irdanaith. I intend to find proof."
+									],
+									[
+										"5",
+										"I have lived among another people for so long that I have begun to think of their home as my own. I will defend it against the Dragon Armies."
+									],
+									[
+										"6",
+										"My people have hidden from the consequences of our ancestors' actions for thousands of years. I intend to discover what we might still do to make amends."
+									]
+								]
+							}
+						]
+					}
+				],
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://5e.tools/img/bestiary/MCV2DC/Irda%20Seeker.webp"
+						}
+					}
+				]
+			}
+		},
+		{
+			"name": "Half-Ogre",
+			"source": "ARotL",
+			"edition": "one",
+			"creatureTypes": [
+				"humanoid"
+			],
+			"size": [
+				"M"
+			],
+			"speed": 30,
+			"darkvision": 60,
+			"traitTags": [
+				"Powerful Build"
+			],
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Darkvision",
+					"entries": [
+						"You have {@sense Darkvision|XPHB} with a range of 60 feet."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Ogre's Might",
+					"entries": [
+						"Immediately after you hit a creature with a melee attack on your turn, you can take a {@variantrule Bonus Action|XPHB} to make an {@variantrule Unarmed Strike|XPHB} against that creature, using the Grapple or Shove option."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Ogre Toughness",
+					"entries": [
+						"Your {@variantrule Hit Points|XPHB|Hit Point} maximum increases by 1, and it increases by 1 again whenever you gain a level."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Powerful Build",
+					"entries": [
+						"You have {@variantrule Advantage|XPHB} on any ability check you make to end the {@condition Grappled|XPHB} condition. You also count as one size larger when determining your {@variantrule Carrying Capacity|XPHB} and the size of creatures you can grapple or shove."
+					]
+				}
+			],
+			"hasFluff": true,
+			"hasFluffImages": true,
+			"fluff": {
+				"entries": [
+					"Born of human and ogre ancestry, half-ogres possess much of the physical might of their ogre kin tempered by the adaptability of their human heritage. Though considerably smaller than full-blooded ogres, half-ogres tower over most inhabitants of Ansalon.",
+					"Half-ogres typically stand between 6 and 7 feet tall and often weigh more than 300 pounds. They have broad shoulders, powerful limbs, and thick features. Their appearances vary considerably, though many possess prominent brows, coarse hair, broad noses, and protruding lower canines. Despite their enormous hands, half-ogres are capable of remarkably delicate work.",
+					{
+						"type": "entries",
+						"name": "Between Two Peoples",
+						"entries": [
+							"Few half-ogres grow up surrounded by others of their kind. Most are raised among humans or ogres, adopting the customs, language, and traditions of the communities in which they spend their childhood.",
+							"In the ogre settlements of Blöde and Daltigoth, half-ogres frequently occupy the lowest ranks of society. Their smaller stature leaves them vulnerable to the demands of their larger kin, and many seek opportunities to escape into the wider world.",
+							"Life among humans presents its own difficulties. Centuries of conflict between humans and ogres have left deep suspicions throughout Ansalon. A half-ogre entering an unfamiliar settlement might find the gates barred long before having the opportunity to introduce themselves.",
+							"Some half-ogres abandon their birth names upon reaching adulthood, adopting names inspired by their accomplishments, physical characteristics, or memorable experiences. Such names are often the first things they have ever been free to choose for themselves."
+						]
+					},
+					{
+						"type": "entries",
+						"name": "Strength in Companionship",
+						"entries": [
+							"Half-ogres can be found throughout the great port cities of Ansalon, particularly Kalaman, Palanthas, and Sanction. Their strength makes them valued dockworkers, sailors, and marines, while the diverse crews of merchant vessels often provide opportunities for companionship that are difficult to find elsewhere.",
+							"Others earn their living as mercenaries, caravan guards, laborers, or gladiators. Some rise to command companies of sellswords, while others become respected figures among the communities they protect.",
+							"A half-ogre who finds acceptance among a band of adventurers might come to regard those companions as family. Such loyalty can endure for a lifetime, extending even to the children and grandchildren of trusted friends."
+						]
+					},
+					{
+						"type": "entries",
+						"name": "Half-Ogre Adventurers",
+						"entries": [
+							"The War of the Lance has drawn half-ogres into the ranks of armies across Ansalon. Some serve alongside their ogre kin in the Dragon Armies, while others defend the very settlements that once refused them entry.",
+							"Consider how your character's experiences shaped their relationship with their heritage. You can roll on the Half-Ogre Origins table or choose an entry to inspire your character.",
+							{
+								"type": "table",
+								"caption": "Half-Ogre Origins",
+								"colLabels": [
+									"1d6",
+									"Origin"
+								],
+								"colStyles": [
+									"col-1 text-center",
+									"col-11"
+								],
+								"rows": [
+									[
+										"1",
+										"I escaped an ogre settlement in Blöde. Someday, I'll return for the people I was forced to leave behind."
+									],
+									[
+										"2",
+										"A merchant captain took me aboard as a child. I learned to tie a dozen knots before I learned to write my own name."
+									],
+									[
+										"3",
+										"I was raised by a blacksmith who taught me that knowing how hard to strike something is more important than how hard you can strike it."
+									],
+									[
+										"4",
+										"I served in the Dragon Armies until an order forced me to choose between my comrades and my conscience."
+									],
+									[
+										"5",
+										"I earned a reputation as a pit fighter in Sanction. Somewhere in that city is a promoter who still insists I owe him one last fight."
+									],
+									[
+										"6",
+										"A wandering Knight of Solamnia once entrusted me with their life. I've spent every day since trying to live up to that trust."
+									]
+								]
+							}
+						]
+					}
+				],
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://i.imgur.com/nweGYc3.png"
+						}
+					}
+				]
+			}
+		},
+		{
+			"name": "Kyrie",
+			"source": "ARotL",
+			"edition": "one",
+			"creatureTypes": [
+				"humanoid"
+			],
+			"size": [
+				"M"
+			],
+			"speed": {
+				"walk": 30,
+				"fly": true
+			},
+			"darkvision": 60,
+			"traitTags": [
+				"Natural Weapon"
+			],
+			"additionalSpells": [
+				{
+					"ability": {
+						"choose": [
+							"int",
+							"wis",
+							"cha"
+						]
+					},
+					"known": {
+						"1": [
+							"druidcraft|xphb#c"
+						]
+					},
+					"innate": {
+						"3": {
+							"daily": {
+								"1": [
+									"feather fall|xphb"
+								]
+							}
+						},
+						"5": {
+							"daily": {
+								"1": [
+									"augury|xphb"
+								]
+							}
+						}
+					}
+				}
+			],
+			"entries": [
+				{
+					"type": "entries",
+					"name": "Darkvision",
+					"entries": [
+						"You have {@sense Darkvision|XPHB} with a range of 60 feet."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Flight",
+					"entries": [
+						"You have a {@variantrule Fly Speed|XPHB} equal to your {@variantrule Speed|xphb}. You can't use this Fly Speed while wearing Medium or Heavy armor or wielding a {@item Shield|XPHB}.",
+						"While flying using this trait, you can't use two hands to make a weapon attack."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Kyrie Mysticism",
+					"entries": [
+						"You know the {@spell Druidcraft|XPHB} cantrip. Starting at character level 3, you always have the {@spell Feather Fall|XPHB} spell prepared. Starting at character level 5, you also have the {@spell Augury|XPHB} spell prepared at all times.",
+						"You can cast each of the two prepared spells once without a spell slot or Material components, and you regain the ability to cast that spell in this way when you finish a {@variantrule Long Rest|XPHB}. You can also cast either spell using any spell slots you have of the appropriate level.",
+						"Intelligence, Wisdom, or Charisma is your spellcasting ability for the spells you cast with this trait (choose when you select this species)."
+					]
+				},
+				{
+					"type": "entries",
+					"name": "Talons",
+					"entries": [
+						"You have talons that you can use to make {@variantrule Unarmed Strike|XPHB|Unarmed Strikes}. You can use your Dexterity modifier instead of your Strength modifier for the attack and damage rolls of these strikes.",
+						"When you hit with them and deal damage, the strike deals Slashing damage equal to {@damage 1d6} plus the ability modifier used for the attack roll, instead of the normal damage of an Unarmed Strike."
+					]
+				}
+			],
+			"hasFluff": true,
+			"hasFluffImages": true,
+			"fluff": {
+				"entries": [
+					"High above the Blood Sea of Istar, among the windswept peaks and precipitous cliffs of its scattered islands, dwell the kyrie. These reclusive, winged people possess an ancient connection to the natural world and a fierce devotion to their families.",
+					"According to legend, the kyrie descend from a community of humans who revered the great birds of Krynn. When the Graygem passed through their homeland, its chaotic magic transformed them, granting them the features of the creatures they so admired. Chislev took these newly formed people under her protection, and the kyrie have revered her ever since.",
+					"Kyrie have humanlike faces and torsos, feathered crests, powerful wings, and slender legs ending in sharp talons. Their plumage varies from deep brown streaked with gold to brilliant white marked with black. Although slightly taller than most humans, their slender builds and hollow bones mean that few kyrie weigh more than 90 pounds. A kyrie can live for approximately 120 years.",
+					{
+						"type": "entries",
+						"name": "The Lost Northstone",
+						"entries": [
+							"Long ago, the kyrie traveled freely among the islands off the northeastern coast of Ansalon. Their families followed the changing seasons, navigating the open sea with the aid of an ancient magical artifact known as the Northstone.",
+							"The theft of the Northstone by the minotaurs brought an end to much of this wandering existence. Forced to establish permanent settlements, the kyrie retreated into the mountainous interiors of Mithas and Kothas, beginning a bitter struggle with the minotaurs that has endured for generations.",
+							"Recovering the Northstone remains a sacred ambition among the kyrie. Young warriors and mystics occasionally leave their homes in search of the artifact, following fragmentary accounts preserved in family histories or rumors carried by sailors from distant ports."
+						]
+					},
+					{
+						"type": "entries",
+						"name": "Life Among the Clouds",
+						"entries": [
+							"Kyrie settlements, known as aeries, occupy remote mountain caves and narrow ledges accessible only by flight. Elaborately patterned hides shelter their entrances from the elements, while woven grasses and soft feathers cover the floors of their living chambers.",
+							"An aerie is home to several generations of closely related families. Eggs and young children occupy its innermost chambers, protected by adults who make their homes nearer the entrances. Since young kyrie are unable to fly for the first few years of their lives, the protection of these chambers is among the community's highest responsibilities.",
+							"Although most kyrie dwell in the Blood Sea Isles, smaller communities have established themselves elsewhere in Ansalon, including the distant shores of Southern Ergoth."
+						]
+					},
+					{
+						"type": "entries",
+						"name": "Children of the Winged Mother",
+						"entries": [
+							"The kyrie worship Chislev as Askyren, the Winged Mother. Their devotion to her endured throughout the centuries following the Cataclysm, even as knowledge of the true gods faded across much of Ansalon.",
+							"Mysticism is woven into the everyday lives of the kyrie. Children learn to recognize approaching storms, interpret the movements of birds, and find meaning in the patterns left by scattered feathers. Experienced mystics serve as healers, spiritual advisers, and keepers of their families' histories.",
+							"Many kyrie also honor Habbakuk and Shinare, particularly when undertaking long journeys. Sargonnas, patron of their ancestral enemies, occupies a place of particular dread in kyrie tradition."
+						]
+					},
+					{
+						"type": "entries",
+						"name": "Kyrie Adventurers",
+						"entries": [
+							"Few kyrie willingly abandon the safety of their aeries without good reason. The growing influence of the Dragon Armies, however, has brought unfamiliar sails and dangerous winged creatures into skies the kyrie once claimed as their own.",
+							"A kyrie might venture inland seeking allies against the minotaurs, investigating an omen from the Winged Mother, or pursuing a threat to their family. Others simply long to experience the freedom their ancestors enjoyed before the loss of the Northstone.",
+							"Consider what first drew your character beyond the familiar skies of their homeland. You can roll on the Kyrie Journeys table or choose an entry to inspire your character.",
+							{
+								"type": "table",
+								"caption": "Kyrie Journeys",
+								"colLabels": [
+									"1d6",
+									"Reason for Adventuring"
+								],
+								"colStyles": [
+									"col-1 text-center",
+									"col-11"
+								],
+								"rows": [
+									[
+										"1",
+										"A dying sailor described a stone that always pointed north. I have followed the trail of his former crewmates ever since."
+									],
+									[
+										"2",
+										"Dragons bearing armed riders have begun circling our mountains. My family sent me to discover whom they serve."
+									],
+									[
+										"3",
+										"The Winged Mother appeared in my dreams and showed me a forest where every tree bore silver feathers."
+									],
+									[
+										"4",
+										"A minotaur spared my life during a raid. I intend to find them and discover why."
+									],
+									[
+										"5",
+										"My clutchmate disappeared while searching for another aerie beyond the Blood Sea. Their last message came from Kalaman."
+									],
+									[
+										"6",
+										"My grandmother spent her life telling me about the distant lands our ancestors visited. I promised to bring her a feather from every corner of Ansalon."
+									]
+								]
+							}
+						]
+					}
+				],
+				"images": [
+					{
+						"type": "image",
+						"href": {
+							"type": "external",
+							"url": "https://i.imgur.com/CqInBey.png"
+						}
+					}
+				]
+			}
 		}
 	],
+	"subclass": [
+		{
+			"name": "Lunar Sorcery",
+			"source": "ARotL",
+			"className": "Sorcerer",
+			"classSource": "xphb",
+			"shortName": "Lunar",
+			"page": 1,
+			"subclassFeatures": [
+				"Lunar Sorcery|Sorcerer|xphb|Lunar|ARotL|3",
+				"Lunar Phase Spells|Sorcerer|xphb|Lunar|ARotL|3",
+				"Orbital Phase|Sorcerer|xphb|Lunar|ARotL|3",
+				"Moonfire|Sorcerer|xphb|Lunar|ARotL|3",
+				"Waning Metamagic|Sorcerer|xphb|Lunar|ARotL|6",
+				"Waxing Tide|Sorcerer|xphb|Lunar|ARotL|6",
+				"Lunar Connection|Sorcerer|xphb|Lunar|ARotL|14",
+				"Night of the Eye|Sorcerer|xphb|Lunar|ARotL|18"
+			],
+			"subclassSpells": [
+				"Protection from Evil and Good",
+				"Lesser Restoration",
+				"Color Spray",
+				"Moonbeam",
+				"Misty Step",
+				"Command",
+				"Ray of Enfeeblement",
+				"Beacon of Hope",
+				"Haste",
+				"Bestow Curse",
+				"Death Ward",
+				"Polymorph",
+				"Blight",
+				"Greater Restoration",
+				"Telekinesis",
+				"Dominate Person"
+			],
+			"additionalSpells": [
+				{
+					"prepared": {
+						"3": [
+							"Protection from Evil and Good",
+							"Lesser Restoration",
+							"Color Spray",
+							"Misty Step",
+							"Command",
+							"Ray of Enfeeblement",
+							"Moonbeam"
+						],
+						"5": [
+							"Beacon of Hope",
+							"Haste",
+							"Bestow Curse"
+						],
+						"7": [
+							"Death Ward",
+							"Polymorph",
+							"Blight"
+						],
+						"9": [
+							"Greater Restoration",
+							"Telekinesis",
+							"Dominate Person"
+						]
+					}
+				}
+			]
+		}
+	],
+	"subclassFeature": [
+		{
+			"name": "Lunar Sorcery",
+			"source": "ARotL",
+			"className": "Sorcerer",
+			"classSource": "xphb",
+			"subclassShortName": "Lunar",
+			"subclassSource": "ARotL",
+			"level": 3,
+			"header": 1,
+			"entries": [
+				"On the world of Krynn, the gods of magic are represented by the three moons: Solinari, the White Moon; Lunitari, the Red Moon; and Nuitari, the Black Moon. At one point in history, these three gods united and became the celestial bodies that control and balance the chaotic tides of magic flowing across Krynn's surface.",
+				"As a result, you or someone in your lineage has been exposed to the concentrated magic of the moons. This might have happened if you were born during the lunar event known as the Night of the Eye, or perhaps you were infused with lunar magic from an artifact of the Towers of High Sorcery. Regardless of how you acquired your magic, your connection to the moons—and thus to the gods of magic in Krynn—is evident when you cast sorcerer spells. This connection might manifest as your pupils glowing in the color of one of the three moons, or as spectral images of their celestial bodies orbiting around you, among other effects."
+			]
+		},
+		{
+			"name": "Lunar Phase Spells",
+			"source": "ARotL",
+			"className": "Sorcerer",
+			"classSource": "XPHB",
+			"subclassShortName": "Lunar",
+			"subclassSource": "ARotL",
+			"level": 3,
+			"header": 2,
+			"entries": [
+				"Whenever you finish a {@variantrule Long Rest|xphb}, you can choose which of the moon's empower you: White, Red, or Black. You gain access to the corresponding spells on the Lunar Phase Spells table below for your chosen moon while empowered.",
+				{
+					"type": "table",
+					"caption": "Lunar Spells",
+					"colLabels": [
+						"Sorcerer Level",
+						"White Moon",
+						"Red Moon",
+						"Black Moon"
+					],
+					"colStyles": [
+						"col-1-5 text-center",
+						"col-3-5 text-center",
+						"col-3-5 text-center",
+						"col-3-5 text-center"
+					],
+					"rows": [
+						[
+							"3rd",
+							"{@spell Lesser Restoration|xphb}, {@spell Protection from Evil and Good|xphb}",
+							"{@spell Color Spray|xphb}, {@spell Misty Step|xphb}",
+							"{@spell Command|xphb}, {@spell Ray of Enfeeblement|xphb}"
+						],
+						[
+							"5th",
+							"{@spell Beacon of Hope|xphb}",
+							"{@spell Haste|xphb}",
+							"{@spell Bestow Curse|xphb}"
+						],
+						[
+							"7th",
+							"{@spell Death Ward|xphb}",
+							"{@spell Polymorph|xphb}",
+							"{@spell Blight|xphb}",
+							""
+						],
+						[
+							"9th",
+							"{@spell Greater Restoration}",
+							"{@spell Telekinesis}",
+							"{@spell Dominate Person}",
+							""
+						]
+					]
+				}
+			]
+		},
+		{
+			"name": "Orbital Phase",
+			"source": "ARotL",
+			"className": "Sorcerer",
+			"classSource": "xphb",
+			"subclassShortName": "Lunar",
+			"subclassSource": "ARotL",
+			"level": 3,
+			"header": 2,
+			"entries": [
+				"Your internal lunar tide responds violently when you surge with raw magic. When you activate your {@classFeature Innate Sorcery|Sorcerer|xphb|1} feature, you can draw upon the light of one of the three moons. Doing so allows you to change your current Lunar Phase to a different moon. You then immediately unleash a burst of lunar power based on the moon you are shifting into.",
+				"{@b White Moon.} You or one ally creature within 30 feet gains {@variantrule Temporary Hit Points|xphb} equal to your Charisma modifier + your proficiency bonus.",
+				"{@b Red Moon.} You can immediately teleport up to 15 feet to an unoccupied space that you can see.",
+				"{@b Black Moon.} Each creature of your choice in a 15-foot {@variantrule Emanation [Area of Effect]|xphb|Emanation} takes Necrotic damage equal to your Charisma modifier."
+			]
+		},
+		{
+			"name": "Moonfire",
+			"source": "ARotL",
+			"className": "Sorcerer",
+			"classSource": "xphb",
+			"subclassShortName": "Lunar",
+			"subclassSource": "ARotL",
+			"level": 3,
+			"header": 2,
+			"entries": [
+				"You can call down the radiant light of the moon on command. You learn the {@spell Moonbeam} spell, which is always prepared for you and it doesn't count against the number of sorcerer spells you can prepare. You can cast this spell once without expending a spell slot. Once you cast this spell in this way, you can't do so again until you finish a {@variantrule Long Rest|xphb}.",
+				"Whenever you cast {@spell Moonbeam}, you can spend up to a number of Sorcery Points equal to your proficiency bonus and increase the radius of the spell by 5 feet for each Sorcery Point spent."
+			]
+		},
+		{
+			"name": "Waning Metamagic",
+			"source": "ARotL",
+			"className": "Sorcerer",
+			"classSource": "xphb",
+			"subclassShortName": "Lunar",
+			"subclassSource": "ARotL",
+			"level": 6,
+			"header": 2,
+			"entries": [
+				"The alignment of your active moon reduces the cost of modifying spells tied to its domain.",
+				"Whenever you apply a {@classFeature Metamagic|Sorcerer|xphb|2} option to one of your Lunar Phase Spells, you reduce the Sorcery Point cost of that {@classFeature Metamagic|Sorcerer|xphb|2} by 1 (minimum 0)."
+			]
+		},
+		{
+			"name": "Waxing Tide",
+			"source": "ARotL",
+			"className": "Sorcerer",
+			"classSource": "xphb",
+			"subclassShortName": "Lunar",
+			"subclassSource": "ARotL",
+			"level": 6,
+			"header": 2,
+			"entries": [
+				"The rising tide of lunar energy reaches its zenith as battle begins. So long as you are not {@condition Incapacitated|xphb} or {@condition Surprised|xphb}, when you roll initiative, you can activate your {@classFeature Innate Sorcery|Sorcerer|xphb|1} feature.",
+				"At 7th level, if you have no uses of Innate Sorcery when you roll initiative, you can spend 3 Sorcery Points to activate it."
+			]
+		},
+		{
+			"name": "Lunar Connection",
+			"source": "ARotL",
+			"className": "Sorcerer",
+			"classSource": "xphb",
+			"subclassShortName": "Lunar",
+			"subclassSource": "ARotL",
+			"level": 14,
+			"header": 2,
+			"entries": [
+				"Your connection to the moons has tempered the lunar tides within you, enhancing your powers while your influenced by them. Your Orbital Phase feature gains the following benefits whenever you activate your Innate Sorcery:",
+				"{@b White Moon.} The {@variantrule Temporary Hit Points} you or one ally gains increase by an amount equal to half your Sorcerer level (rounded down).",
+				"{@b Red Moon.} Immediately after teleporting, you gain the {@condition Invisible} condition until the end of your next turn or until you make an attack roll or cast a spell.",
+				"{@b Black Moon.} One creature that has taken Necrotic damage from you must succeed on a Charisma saving throw against your spell save DC or have {@variantrule Vulnerability} to the next spell you cast before the end of your next turn."
+			]
+		},
+		{
+			"name": "Night of the Eye",
+			"source": "ARotL",
+			"className": "Sorcerer",
+			"classSource": "xphb",
+			"subclassShortName": "Lunar",
+			"subclassSource": "ARotL",
+			"level": 18,
+			"header": 2,
+			"entries": [
+				"You can harness the awe-inspiring and terrifying power of the Night of the Eye. As a Bonus action, which you can take as part of activating your Innate Sorcery feature, you can trigger a localized lunar alignment for 1 minute, gaining the following benefits:",
+				{
+					"type": "list",
+					"items": [
+						"Once on each of your turns, (no action required) you can change your active moon to a different one.",
+						"The {@classFeature Metamagic|Sorcerer|xphb|2} reduction from your {@subclassFeature Waning Metamagic|Sorcerer|xphb|Lunar|ARotL|6} feature increases by 1.",
+						"If a creature that you can see within 60 feet casts a spell, you can as a {@variantrule Reaction} modify their spell and apply {@classFeature Metamagic|Sorcerer|xphb|2} options as if you are casting the spell.",
+						"As a Bonus action, you can expend one {@variantrule Hit Point Dice|xphb|Hit Point Die} and regain Sorcery Points equal to one roll of your Hit Die + your Charisma modifier."
+					]
+				}
+			]
+		}
+	],
+	"spell": [],
+	"legendaryGroup": [],
 	"subrace": [
 		{
 			"name": "Aurak",
@@ -2492,245 +3208,6 @@
 			}
 		}
 	],
-	"subclass": [
-		{
-			"name": "Lunar Sorcery",
-			"source": "ARotL",
-			"className": "Sorcerer",
-			"classSource": "xphb",
-			"shortName": "Lunar",
-			"page": 1,
-			"subclassFeatures": [
-				"Lunar Sorcery|Sorcerer|xphb|Lunar|ARotL|3",
-				"Lunar Phase Spells|Sorcerer|xphb|Lunar|ARotL|3",
-				"Orbital Phase|Sorcerer|xphb|Lunar|ARotL|3",
-				"Moonfire|Sorcerer|xphb|Lunar|ARotL|3",
-				"Waning Metamagic|Sorcerer|xphb|Lunar|ARotL|6",
-				"Waxing Tide|Sorcerer|xphb|Lunar|ARotL|6",
-				"Lunar Connection|Sorcerer|xphb|Lunar|ARotL|14",
-				"Night of the Eye|Sorcerer|xphb|Lunar|ARotL|18"
-			],
-			"subclassSpells": [
-				"Protection from Evil and Good",
-				"Lesser Restoration",
-				"Color Spray",
-				"Moonbeam",
-				"Misty Step",
-				"Command",
-				"Ray of Enfeeblement",
-				"Beacon of Hope",
-				"Haste",
-				"Bestow Curse",
-				"Death Ward",
-				"Polymorph",
-				"Blight",
-				"Greater Restoration",
-				"Telekinesis",
-				"Dominate Person"
-			],
-			"additionalSpells": [
-				{
-					"prepared": {
-						"3": [
-							"Protection from Evil and Good",
-							"Lesser Restoration",
-							"Color Spray",
-							"Misty Step",
-							"Command",
-							"Ray of Enfeeblement",
-							"Moonbeam"
-						],
-						"5": [
-							"Beacon of Hope",
-							"Haste",
-							"Bestow Curse"
-						],
-						"7": [
-							"Death Ward",
-							"Polymorph",
-							"Blight"
-						],
-						"9": [
-							"Greater Restoration",
-							"Telekinesis",
-							"Dominate Person"
-						]
-					}
-				}
-			]
-		}
-	],
-	"subclassFeature": [
-		{
-			"name": "Lunar Sorcery",
-			"source": "ARotL",
-			"className": "Sorcerer",
-			"classSource": "xphb",
-			"subclassShortName": "Lunar",
-			"subclassSource": "ARotL",
-			"level": 3,
-			"header": 1,
-			"entries": [
-				"On the world of Krynn, the gods of magic are represented by the three moons: Solinari, the White Moon; Lunitari, the Red Moon; and Nuitari, the Black Moon. At one point in history, these three gods united and became the celestial bodies that control and balance the chaotic tides of magic flowing across Krynn's surface.",
-				"As a result, you or someone in your lineage has been exposed to the concentrated magic of the moons. This might have happened if you were born during the lunar event known as the Night of the Eye, or perhaps you were infused with lunar magic from an artifact of the Towers of High Sorcery. Regardless of how you acquired your magic, your connection to the moons—and thus to the gods of magic in Krynn—is evident when you cast sorcerer spells. This connection might manifest as your pupils glowing in the color of one of the three moons, or as spectral images of their celestial bodies orbiting around you, among other effects."
-			]
-		},
-		{
-			"name": "Lunar Phase Spells",
-			"source": "ARotL",
-			"className": "Sorcerer",
-			"classSource": "XPHB",
-			"subclassShortName": "Lunar",
-			"subclassSource": "ARotL",
-			"level": 3,
-			"header": 2,
-			"entries": [
-				"Whenever you finish a {@variantrule Long Rest|xphb}, you can choose which of the moon's empower you: White, Red, or Black. You gain access to the corresponding spells on the Lunar Phase Spells table below for your chosen moon while empowered.",
-				{
-					"type": "table",
-					"caption": "Lunar Spells",
-					"colLabels": [
-						"Sorcerer Level",
-						"White Moon",
-						"Red Moon",
-						"Black Moon"
-					],
-					"colStyles": [
-						"col-1-5 text-center",
-						"col-3-5 text-center",
-						"col-3-5 text-center",
-						"col-3-5 text-center"
-					],
-					"rows": [
-						[
-							"3rd",
-							"{@spell Lesser Restoration|xphb}, {@spell Protection from Evil and Good|xphb}",
-							"{@spell Color Spray|xphb}, {@spell Misty Step|xphb}",
-							"{@spell Command|xphb}, {@spell Ray of Enfeeblement|xphb}"
-						],
-						[
-							"5th",
-							"{@spell Beacon of Hope|xphb}",
-							"{@spell Haste|xphb}",
-							"{@spell Bestow Curse|xphb}"
-						],
-						[
-							"7th",
-							"{@spell Death Ward|xphb}",
-							"{@spell Polymorph|xphb}",
-							"{@spell Blight|xphb}",
-							""
-						],
-						[
-							"9th",
-							"{@spell Greater Restoration}",
-							"{@spell Telekinesis}",
-							"{@spell Dominate Person}",
-							""
-						]
-					]
-				}
-			]
-		},
-		{
-			"name": "Orbital Phase",
-			"source": "ARotL",
-			"className": "Sorcerer",
-			"classSource": "xphb",
-			"subclassShortName": "Lunar",
-			"subclassSource": "ARotL",
-			"level": 3,
-			"header": 2,
-			"entries": [
-				"Your internal lunar tide responds violently when you surge with raw magic. When you activate your {@classFeature Innate Sorcery|Sorcerer|xphb|1} feature, you can draw upon the light of one of the three moons. Doing so allows you to change your current Lunar Phase to a different moon. You then immediately unleash a burst of lunar power based on the moon you are shifting into.",
-				"{@b White Moon.} You or one ally creature within 30 feet gains {@variantrule Temporary Hit Points|xphb} equal to your Charisma modifier + your proficiency bonus.",
-				"{@b Red Moon.} You can immediately teleport up to 15 feet to an unoccupied space that you can see.",
-				"{@b Black Moon.} Each creature of your choice in a 15-foot {@variantrule Emanation [Area of Effect]|xphb|Emanation} takes Necrotic damage equal to your Charisma modifier."
-			]
-		},
-		{
-			"name": "Moonfire",
-			"source": "ARotL",
-			"className": "Sorcerer",
-			"classSource": "xphb",
-			"subclassShortName": "Lunar",
-			"subclassSource": "ARotL",
-			"level": 3,
-			"header": 2,
-			"entries": [
-				"You can call down the radiant light of the moon on command. You learn the {@spell Moonbeam} spell, which is always prepared for you and it doesn't count against the number of sorcerer spells you can prepare. You can cast this spell once without expending a spell slot. Once you cast this spell in this way, you can't do so again until you finish a {@variantrule Long Rest|xphb}.",
-				"Whenever you cast {@spell Moonbeam}, you can spend up to a number of Sorcery Points equal to your proficiency bonus and increase the radius of the spell by 5 feet for each Sorcery Point spent."
-			]
-		},
-		{
-			"name": "Waning Metamagic",
-			"source": "ARotL",
-			"className": "Sorcerer",
-			"classSource": "xphb",
-			"subclassShortName": "Lunar",
-			"subclassSource": "ARotL",
-			"level": 6,
-			"header": 2,
-			"entries": [
-				"The alignment of your active moon reduces the cost of modifying spells tied to its domain.",
-				"Whenever you apply a {@classFeature Metamagic|Sorcerer|xphb|2} option to one of your Lunar Phase Spells, you reduce the Sorcery Point cost of that {@classFeature Metamagic|Sorcerer|xphb|2} by 1 (minimum 0)."
-			]
-		},
-		{
-			"name": "Waxing Tide",
-			"source": "ARotL",
-			"className": "Sorcerer",
-			"classSource": "xphb",
-			"subclassShortName": "Lunar",
-			"subclassSource": "ARotL",
-			"level": 6,
-			"header": 2,
-			"entries": [
-				"The rising tide of lunar energy reaches its zenith as battle begins. So long as you are not {@condition Incapacitated|xphb} or {@condition Surprised|xphb}, when you roll initiative, you can activate your {@classFeature Innate Sorcery|Sorcerer|xphb|1} feature.",
-				"At 7th level, if you have no uses of Innate Sorcery when you roll initiative, you can spend 3 Sorcery Points to activate it."
-			]
-		},
-		{
-			"name": "Lunar Connection",
-			"source": "ARotL",
-			"className": "Sorcerer",
-			"classSource": "xphb",
-			"subclassShortName": "Lunar",
-			"subclassSource": "ARotL",
-			"level": 14,
-			"header": 2,
-			"entries": [
-				"Your connection to the moons has tempered the lunar tides within you, enhancing your powers while your influenced by them. Your Orbital Phase feature gains the following benefits whenever you activate your Innate Sorcery:",
-				"{@b White Moon.} The {@variantrule Temporary Hit Points} you or one ally gains increase by an amount equal to half your Sorcerer level (rounded down).",
-				"{@b Red Moon.} Immediately after teleporting, you gain the {@condition Invisible} condition until the end of your next turn or until you make an attack roll or cast a spell.",
-				"{@b Black Moon.} One creature that has taken Necrotic damage from you must succeed on a Charisma saving throw against your spell save DC or have {@variantrule Vulnerability} to the next spell you cast before the end of your next turn."
-			]
-		},
-		{
-			"name": "Night of the Eye",
-			"source": "ARotL",
-			"className": "Sorcerer",
-			"classSource": "xphb",
-			"subclassShortName": "Lunar",
-			"subclassSource": "ARotL",
-			"level": 18,
-			"header": 2,
-			"entries": [
-				"You can harness the awe-inspiring and terrifying power of the Night of the Eye. As a Bonus action, which you can take as part of activating your Innate Sorcery feature, you can trigger a localized lunar alignment for 1 minute, gaining the following benefits:",
-				{
-					"type": "list",
-					"items": [
-						"Once on each of your turns, (no action required) you can change your active moon to a different one.",
-						"The {@classFeature Metamagic|Sorcerer|xphb|2} reduction from your {@subclassFeature Waning Metamagic|Sorcerer|xphb|Lunar|ARotL|6} feature increases by 1.",
-						"If a creature that you can see within 60 feet casts a spell, you can as a {@variantrule Reaction} modify their spell and apply {@classFeature Metamagic|Sorcerer|xphb|2} options as if you are casting the spell.",
-						"As a Bonus action, you can expend one {@variantrule Hit Point Dice|xphb|Hit Point Die} and regain Sorcery Points equal to one roll of your Hit Die + your Charisma modifier."
-					]
-				}
-			]
-		}
-	],
-	"spell": [],
-	"legendaryGroup": [],
 	"background": [
 		{
 			"name": "Knight of Solamnia",
